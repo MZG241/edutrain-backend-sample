@@ -1,0 +1,17 @@
+
+fastapi[standard]
+sqlalchemy[asyncio]
+asyncpg
+python-slugify
+psycopg[binary]
+pydantic-settings
+alembic
+pwdlib[argon2]
+email-validator
+python-multipart
+Pillow
+reportlab
+
+pytest
+pytest-asyncio
+httpx

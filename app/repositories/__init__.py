@@ -1,0 +1,3 @@
+﻿from app.repositories.user_repository import user_repository
+from app.repositories.student_repository import student_repository
+from app.repositories.course_repository import course_repository
