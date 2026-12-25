@@ -17,7 +17,7 @@ from app.db.base import Base
 
 
 def generate_request_number() -> str:
-    return f"DMD-{token_hex(16).upper()}"
+    return f"DMD-{token_hex(6).upper()}"
 
 
 class Enrollment(Base):
@@ -51,7 +51,7 @@ class Enrollment(Base):
     )
 
     request_number: Mapped[str] = mapped_column(
-        String(36),
+        String(16),
         default=generate_request_number,
         nullable=False,
     )
